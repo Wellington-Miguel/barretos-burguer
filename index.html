@@ -44,11 +44,11 @@
     rel="stylesheet" />
 
   <!-- Preload da Logo Principal em Alta Definição -->
-  <link rel="preload" as="image" href="assets/brand/logo-barretos-hd.webp" type="image/webp" />
+  <link rel="preload" as="image" href="assets/brand/logo-nova-barretos.webp" type="image/webp" />
 
   <!-- Estilos Modulares -->
-  <link rel="stylesheet" href="css/tokens.css?v=6" />
-  <link rel="stylesheet" href="css/styles.css?v=6" />
+  <link rel="stylesheet" href="css/tokens.css?v=8" />
+  <link rel="stylesheet" href="css/styles.css?v=8" />
 </head>
 
 <body>
@@ -176,16 +176,19 @@
           </svg>
         </div>
 
-        <!-- Cabeçalho Limpo da Marca (Logo Oficial + Chamada) -->
+        <!-- Cabeçalho Limpo da Marca (Nova Logo Oficial + Subtítulo + Chamada) -->
         <header class="brand-header">
           <div class="brand-logo-wrap">
-            <picture>
-              <source srcset="assets/brand/logo-barretos-hd.webp" type="image/webp" />
-              <img class="brand-logo" src="assets/brand/logo-barretos-hd.png" width="480" height="259"
-                alt="Barretos Burguer Artesanal — Hambúrguer no chapéu de couro e letreiro com cacto mandacaru"
+            <picture class="brand-logo-picture">
+              <source srcset="assets/brand/logo-nova-barretos.webp" type="image/webp" />
+              <img class="brand-logo" src="assets/brand/logo-nova-barretos.png" width="480" height="115"
+                alt="Barretos — Burguer e Pizza Artesanal"
                 fetchpriority="high" />
             </picture>
+            <p class="brand-tagline" data-brand-tagline>BURGUER E PIZZA ARTESANAL</p>
           </div>
+
+          <span class="brand-header__accent" aria-hidden="true"></span>
 
           <h1 class="brand-headline" data-brand-headline>BATEU A FOME AÍ?</h1>
         </header>
@@ -193,17 +196,23 @@
         <!-- 5 Botões Principais (Título único à esquerda + Ícone colorido da marca à direita) -->
         <nav aria-label="Canais de pedido, suporte e avaliação">
           <ul class="cta-list">
-            <!-- Botão 1: Pedir com Descontos/Vantagens (Ícone Hambúrguer Oficial da Logo) -->
+            <!-- Botão 1: Pedir com Descontos (Ícone Cupom de Desconto) -->
             <li>
               <a class="cta-button cta-button--primary" href="https://barretosburguer.com.br/" data-link-key="pecaAqui"
                 target="_blank" rel="noopener noreferrer">
                 <span class="cta-button__label">Pedir com Descontos</span>
                 <span class="cta-button__icon-box" aria-hidden="true">
-                  <picture class="cta-button__emblem-wrap">
-                    <source srcset="assets/icons/barretos-burger-icon.webp" type="image/webp" />
-                    <img class="cta-button__emblem" src="assets/icons/barretos-burger-icon.png" width="32" height="19"
-                      alt="" decoding="async" />
-                  </picture>
+                  <svg class="cta-button__icon cta-button__icon--coupon" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M3.75 6.5C2.92 6.5 2.25 7.17 2.25 8v1.65a.75.75 0 0 0 .58.73 2.25 2.25 0 0 1 0 4.38.75.75 0 0 0-.58.73V17.15c0 .83.67 1.5 1.5 1.5h16.5c.83 0 1.5-.67 1.5-1.5V15.5a.75.75 0 0 0-.58-.73 2.25 2.25 0 0 1 0-4.38.75.75 0 0 0 .58-.73V8c0-.83-.67-1.5-1.5-1.5H3.75Z"
+                      fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.85"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M8.5 7.25v1.6M8.5 11.2v1.6M8.5 15.15v1.6" stroke="currentColor" stroke-width="1.65"
+                      stroke-linecap="round" />
+                    <path d="M12.5 15.1L17.3 10.1" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" />
+                    <circle cx="12.9" cy="10.4" r="1.25" fill="currentColor" />
+                    <circle cx="16.9" cy="14.7" r="1.25" fill="currentColor" />
+                  </svg>
                 </span>
               </a>
             </li>
@@ -334,8 +343,8 @@
   </div>
 
   <!-- Scripts de Configuração e Rastreamento UTM -->
-  <script src="config.js?v=6"></script>
-  <script src="js/main.js?v=6"></script>
+  <script src="config.js?v=8"></script>
+  <script src="js/main.js?v=8"></script>
 </body>
 
 </html>

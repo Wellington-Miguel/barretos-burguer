@@ -84,6 +84,7 @@
     // 2. Hidrata textos opcionais de marca caso alterados no config.js
     if (config.brand) {
       const textMap = {
+        "[data-brand-tagline]": config.brand.tagline,
         "[data-brand-headline]": config.brand.headline,
         "[data-brand-hours-title]": config.brand.hoursTitle,
         "[data-brand-hours-value]": config.brand.hoursValue,

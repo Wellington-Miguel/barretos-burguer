@@ -30,6 +30,7 @@ window.LINKS_CONFIG = {
 
   // Textos rápidos de chamada, horários e rodapé (editáveis sem mexer no HTML)
   brand: {
+    tagline: "BURGUER E PIZZA ARTESANAL",
     headline: "BATEU A FOME AÍ?",
     hoursTitle: "Horários de funcionamento",
     hoursValue: "Terça a domingo - 18h às 23h",

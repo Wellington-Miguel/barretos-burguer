@@ -283,24 +283,37 @@ body {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  margin-bottom: 16px;
+  padding-top: 4px;
+  margin-bottom: 18px;
   position: relative;
   z-index: 1;
 }
 
 .brand-logo-wrap {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  width: 100%;
   margin-bottom: 11px;
 }
 
+.brand-logo-picture {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
 .brand-logo {
-  width: 184px;
-  max-width: 60vw;
+  width: 244px;
+  max-width: 78%;
   height: auto;
   display: block;
-  filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.52));
+  margin: 0 auto;
+  filter:
+    drop-shadow(0 8px 20px rgba(0, 0, 0, 0.56))
+    drop-shadow(0 0 18px rgba(244, 142, 16, 0.14));
   transition: transform 0.35s var(--ease-out-expo);
 }
 
@@ -308,14 +321,42 @@ body {
   transform: scale(1.025);
 }
 
+.brand-tagline {
+  margin-top: 7px;
+  font-family: var(--font-body);
+  font-size: clamp(0.60rem, 2.55vw, 0.68rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.24em;
+  padding-left: 0.24em; /* Compensa o letter-spacing final para centralização óptica exata */
+  text-transform: uppercase;
+  color: #F6EAD9;
+  text-align: center;
+  opacity: 0.94;
+}
+
+.brand-header__accent {
+  width: 64px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 174, 52, 0.65) 50%,
+    transparent 100%
+  );
+  margin-bottom: 11px;
+  display: block;
+}
+
 .brand-headline {
   font-family: var(--font-display);
   font-weight: 400;
-  font-size: clamp(1.26rem, 5.4vw, 1.48rem);
+  font-size: clamp(1.12rem, 4.7vw, 1.30rem);
   line-height: 1.15;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.045em;
   text-transform: uppercase;
-  color: var(--text-cream);
+  color: var(--text-sand);
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
   margin-bottom: 0;
 }
@@ -407,22 +448,23 @@ body {
 }
 
 .cta-button--primary .cta-button__icon-box {
-  background: rgba(28, 9, 3, 0.76);
-  border-color: rgba(255, 236, 208, 0.34);
-  box-shadow: inset 0 1px 0 rgba(255, 245, 230, 0.14);
+  background: rgba(30, 9, 2, 0.58);
+  border-color: rgba(255, 236, 204, 0.36);
+  box-shadow: inset 0 1px 0 rgba(255, 248, 232, 0.18);
 }
 
-.cta-button__emblem-wrap {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.cta-button__icon--coupon {
+  width: 23px;
+  height: 23px;
+  color: #FFE7A8;
+  transform: rotate(-8deg);
+  filter: drop-shadow(0 1px 4px rgba(24, 6, 0, 0.45));
+  transition: transform 0.28s var(--ease-spring), color 0.24s ease;
 }
 
-.cta-button__emblem {
-  width: 29px;
-  height: auto;
-  display: block;
-  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.45));
+.cta-button--primary:hover .cta-button__icon--coupon {
+  color: #FFF7DE;
+  transform: rotate(-3deg) scale(1.06);
 }
 
 .cta-button--primary::after {
@@ -799,7 +841,7 @@ body {
   }
 
   .brand-logo {
-    width: 200px;
+    width: 274px;
   }
 
   .watermark--sun {
@@ -862,7 +904,7 @@ body {
   }
 
   .brand-logo {
-    width: 166px;
+    width: 222px;
   }
 
   .brand-header {

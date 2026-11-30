@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <!-- Cupom / Ticket de Desconto com picote lateral e símbolo % -->
+  <path
+    d="M3.75 6.5C2.92 6.5 2.25 7.17 2.25 8v1.65a.75.75 0 0 0 .58.73 2.25 2.25 0 0 1 0 4.38.75.75 0 0 0-.58.73V17.15c0 .83.67 1.5 1.5 1.5h16.5c.83 0 1.5-.67 1.5-1.5V15.5a.75.75 0 0 0-.58-.73 2.25 2.25 0 0 1 0-4.38.75.75 0 0 0 .58-.73V8c0-.83-.67-1.5-1.5-1.5H3.75Z"
+    fill="currentColor"
+    fill-opacity="0.16"
+    stroke="currentColor"
+    stroke-width="1.85"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Linha pontilhada do destacável -->
+  <path d="M8.5 7.25v1.6M8.5 11.2v1.6M8.5 15.15v1.6" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" />
+  <!-- Símbolo de Desconto (%) -->
+  <path d="M12.5 15.1L17.3 10.1" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+  <circle cx="12.9" cy="10.4" r="1.25" fill="currentColor" />
+  <circle cx="16.9" cy="14.7" r="1.25" fill="currentColor" />
+</svg>
